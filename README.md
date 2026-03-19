@@ -1,0 +1,2 @@
+Neste projeto foi apenas uma forma de treinar a linguagem de programação Java, foi minha primeira vez escrevendo em Java, então foi apenas para praticar Java, Git e GitHub.
+Sei que tem muita coisa que deve dar para diminuir, ou até organizar melhor em classes, olhando agora realmente não usei o conceito de OO direito.
